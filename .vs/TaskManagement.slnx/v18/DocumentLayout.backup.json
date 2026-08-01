@@ -1,0 +1,555 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\parham\\source\\repos\\TaskManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\apptheme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\apptheme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|c:\\users\\parham\\source\\repos\\taskmanagement\\taskmanagement\\taskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\taskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\taskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\taskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\taskform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\taskform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\projectselectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\projectselectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\managemembersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\managemembersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\managemembersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\managemembersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\editprojectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\editprojectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\editprojectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\editprojectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\addmemberform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\addmemberform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\addmemberform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\addmemberform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\createprojectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\createprojectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\createprojectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\createprojectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\projectselectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\projectselectform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\projectselectform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\projectselectform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\projectselectform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\projectselectform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\model\\projectmembers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\model\\projectmembers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\managemembersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\managemembersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|TaskManagement||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\model\\projecttask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\model\\projecttask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\model\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\model\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\model\\projects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\model\\projects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|C:\\Users\\parham\\source\\repos\\TaskManagement\\taskmanagement\\ado.net entity data model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D31020EA-26E5-412E-842B-827F0732E42F}|TaskManagement\\TaskManagement.csproj|solutionrelative:taskmanagement\\ado.net entity data model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\parham\\source\\repos\\TaskManagement\\packages\\EntityFramework.4.3.1\\tools\\EF4.3on.NET4.5Readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:packages\\EntityFramework.4.3.1\\tools\\EF4.3on.NET4.5Readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\TaskForm.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\TaskForm.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\TaskForm.cs [Design]",
+              "RelativeToolTip": "TaskManagement\\TaskForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T14:11:20.133Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskForm.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\TaskForm.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\TaskForm.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\TaskForm.cs",
+              "RelativeToolTip": "TaskManagement\\TaskForm.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAgwLUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T14:11:22.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\MainForm.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\MainForm.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\MainForm.cs [Design]",
+              "RelativeToolTip": "TaskManagement\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T16:35:49.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\MainForm.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\MainForm.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\MainForm.cs",
+              "RelativeToolTip": "TaskManagement\\MainForm.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAgwKAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T16:35:53.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\TaskForm.Designer.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\TaskForm.Designer.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\TaskForm.Designer.cs",
+              "RelativeToolTip": "TaskManagement\\TaskForm.Designer.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowJwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T14:19:52.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppTheme.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\AppTheme.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\AppTheme.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\AppTheme.cs",
+              "RelativeToolTip": "TaskManagement\\AppTheme.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T22:15:15.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProjectSelectForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\ProjectSelectForm.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\ProjectSelectForm.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\ProjectSelectForm.cs [Design]",
+              "RelativeToolTip": "TaskManagement\\ProjectSelectForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T13:50:55.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ManageMembersForm.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\ManageMembersForm.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\ManageMembersForm.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\ManageMembersForm.cs",
+              "RelativeToolTip": "TaskManagement\\ManageMembersForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T22:02:37.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManageMembersForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\ManageMembersForm.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\ManageMembersForm.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\ManageMembersForm.cs [Design]",
+              "RelativeToolTip": "TaskManagement\\ManageMembersForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T22:02:32.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EditProjectForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\EditProjectForm.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\EditProjectForm.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\EditProjectForm.cs [Design]",
+              "RelativeToolTip": "TaskManagement\\EditProjectForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T14:38:52.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EditProjectForm.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\EditProjectForm.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\EditProjectForm.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\EditProjectForm.cs",
+              "RelativeToolTip": "TaskManagement\\EditProjectForm.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwBcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T14:41:18.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddMemberForm.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\AddMemberForm.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\AddMemberForm.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\AddMemberForm.cs",
+              "RelativeToolTip": "TaskManagement\\AddMemberForm.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAwEMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T12:25:41.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddMemberForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\AddMemberForm.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\AddMemberForm.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\AddMemberForm.cs [Design]",
+              "RelativeToolTip": "TaskManagement\\AddMemberForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T12:20:12.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateProjectForm.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\CreateProjectForm.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\CreateProjectForm.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\CreateProjectForm.cs",
+              "RelativeToolTip": "TaskManagement\\CreateProjectForm.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAkwEcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T14:22:09.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateProjectForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\CreateProjectForm.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\CreateProjectForm.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\CreateProjectForm.cs [Design]",
+              "RelativeToolTip": "TaskManagement\\CreateProjectForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T14:17:24.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProjectSelectForm.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\ProjectSelectForm.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\ProjectSelectForm.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\ProjectSelectForm.cs",
+              "RelativeToolTip": "TaskManagement\\ProjectSelectForm.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAkwGwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T13:50:58.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\Program.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\Program.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\Program.cs",
+              "RelativeToolTip": "TaskManagement\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAcwCsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T14:38:28.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\LoginForm.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\LoginForm.cs [Design]",
+              "RelativeToolTip": "TaskManagement\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T09:04:01.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\MainForm.Designer.cs",
+              "RelativeToolTip": "TaskManagement\\MainForm.Designer.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAcwK4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T22:07:25.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProjectSelectForm.resx",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\ProjectSelectForm.resx",
+              "RelativeDocumentMoniker": "TaskManagement\\ProjectSelectForm.resx",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\ProjectSelectForm.resx",
+              "RelativeToolTip": "TaskManagement\\ProjectSelectForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-07-30T22:29:08.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProjectSelectForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\ProjectSelectForm.Designer.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\ProjectSelectForm.Designer.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\ProjectSelectForm.Designer.cs",
+              "RelativeToolTip": "TaskManagement\\ProjectSelectForm.Designer.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAcwHAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-30T22:08:09.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\LoginForm.Designer.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\LoginForm.Designer.cs",
+              "RelativeToolTip": "TaskManagement\\LoginForm.Designer.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwHEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T20:32:49.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\LoginForm.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\LoginForm.cs",
+              "RelativeToolTip": "TaskManagement\\LoginForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T09:41:25.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProjectTask.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\Model\\ProjectTask.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\Model\\ProjectTask.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\Model\\ProjectTask.cs",
+              "RelativeToolTip": "TaskManagement\\Model\\ProjectTask.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T10:34:32.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProjectMembers.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\Model\\ProjectMembers.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\Model\\ProjectMembers.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\Model\\ProjectMembers.cs",
+              "RelativeToolTip": "TaskManagement\\Model\\ProjectMembers.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T09:46:44.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ManageMembersForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\ManageMembersForm.Designer.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\ManageMembersForm.Designer.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\ManageMembersForm.Designer.cs",
+              "RelativeToolTip": "TaskManagement\\ManageMembersForm.Designer.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAtwEgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T22:26:10.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\App.config",
+              "RelativeDocumentMoniker": "TaskManagement\\App.config",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\App.config",
+              "RelativeToolTip": "TaskManagement\\App.config",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-07-25T14:29:06.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TaskManagement",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\TaskManagement.csproj",
+              "RelativeDocumentMoniker": "TaskManagement\\TaskManagement.csproj",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\TaskManagement.csproj",
+              "RelativeToolTip": "TaskManagement\\TaskManagement.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-07-25T15:21:31.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "TaskManagement\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T13:45:29.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\packages.config",
+              "RelativeDocumentMoniker": "TaskManagement\\packages.config",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\packages.config",
+              "RelativeToolTip": "TaskManagement\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-07-25T14:55:24.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Projects.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\Model\\Projects.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\Model\\Projects.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\Model\\Projects.cs",
+              "RelativeToolTip": "TaskManagement\\Model\\Projects.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T09:44:48.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\Model\\Users.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\Model\\Users.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\Model\\Users.cs",
+              "RelativeToolTip": "TaskManagement\\Model\\Users.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T09:44:05.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ADO.NET Entity Data Model.cs",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\ADO.NET Entity Data Model.cs",
+              "RelativeDocumentMoniker": "TaskManagement\\ADO.NET Entity Data Model.cs",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\TaskManagement\\ADO.NET Entity Data Model.cs",
+              "RelativeToolTip": "TaskManagement\\ADO.NET Entity Data Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T15:32:47.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "EF4.3on.NET4.5Readme.txt",
+              "DocumentMoniker": "C:\\Users\\parham\\source\\repos\\TaskManagement\\packages\\EntityFramework.4.3.1\\tools\\EF4.3on.NET4.5Readme.txt",
+              "RelativeDocumentMoniker": "packages\\EntityFramework.4.3.1\\tools\\EF4.3on.NET4.5Readme.txt",
+              "ToolTip": "C:\\Users\\parham\\source\\repos\\TaskManagement\\packages\\EntityFramework.4.3.1\\tools\\EF4.3on.NET4.5Readme.txt",
+              "RelativeToolTip": "packages\\EntityFramework.4.3.1\\tools\\EF4.3on.NET4.5Readme.txt",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-07-25T14:44:56.952Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
